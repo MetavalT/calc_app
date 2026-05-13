@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card-header">
+    <div class="icon">+</div>
+    <div>
+        <h2>Calculate</h2>
+        <p>Select a formula to get started</p>
+    </div>
+</div>
+
+<div class="divider"></div>
+
+<form method="POST">
+
+    <div class="form-group">
+        <label>Select Formula</label>
+        <select name="formula_id" onchange="this.form.submit()">
+            <option>Select</option>
+            {% for f in formulas %}
+            <option value="{{ f.id }}">{{ f.name }}</option>
+            {% endfor %}
+        </select>
+    </div>
+
+</form>
+
+{% if request.form.formula_id %}
+<form method="POST">
+    <input type="hidden" name="formula_id" value="{{ request.form.formula_id }}">
+
+    {% for f in formulas %}
+        {% if f.id == request.form.formula_id|int %}
+            {% for var in f.variables %}
+                <div class="form-group">
+                    <label>{{ var }}</label>
+                    <input name="{{ var }}" required>
+                </div>
+            {% endfor %}
+        {% endif %}
+    {% endfor %}
+
+    <button type="submit">Calculate</button>
+</form>
+{% endif %}
+
+{% if result %}
+<div class="result">
+    Result: {{ result }}
+</div>
+{% endif %}
+
+{% endblock %}

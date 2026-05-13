@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Add Formula (JSON)</h2>
+<div class="divider"></div>
+
+<form method="POST">
+
+    <div class="form-group">
+        <textarea name="formula_json" rows="10" style="width:100%; border-radius:10px; padding:10px;">
+{
+  "name": "New Formula",
+  "expression": "X = A + B",
+  "variables": {
+    "A": "Value A",
+    "B": "Value B"
+  }
+}
+        </textarea>
+    </div>
+
+    <button type="submit">Add Formula</button>
+
+</form>
+
+{% endblock %}

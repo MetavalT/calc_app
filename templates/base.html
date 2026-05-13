@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculation App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <h1>🧮 Calculation App</h1>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/add_formula">Add Formula</a>
+        <a href="/history">History</a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="card">
+        {% block content %}{% endblock %}
+    </div>
+</div>
+
+</body>
+</html>

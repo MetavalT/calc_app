@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>History</h2>
+
+<div class="divider"></div>
+
+<a href="/history?filter=day">Today</a> |
+<a href="/history?filter=week">Week</a> |
+<a href="/history?filter=month">Month</a> |
+<a href="/history">All</a>
+
+<table>
+<tr>
+    <th>Name</th>
+    <th>Inputs</th>
+    <th>Result</th>
+    <th>Date</th>
+</tr>
+
+{% for c in calculations %}
+<tr>
+    <td>{{ c.name }}</td>
+    <td>{{ c.inputs }}</td>
+    <td>{{ c.result }}</td>
+    <td>{{ c.timestamp }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}
