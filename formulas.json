@@ -1,12 +1,56 @@
 [
-  {
-    "id": 1,
-    "name": "Flow Rate",
-    "expression": "Q = A * V",
-    "variables": {
-      "A": "Area",
-      "V": "Velocity"
+    {
+        "id": 1,
+        "name": "Flow Rate",
+        "expression": "Q = A * V",
+        "variables": {
+            "A": "Area",
+            "V": "Velocity"
+        }
+    },
+    {
+        "name": "New Formula",
+        "expression": "X = A + B",
+        "variables": {
+            "A": "Value A",
+            "B": "Value B"
+        },
+        "id": 2
+    },
+    {
+        "name": "New Formula",
+        "expression": "X = A + B",
+        "variables": {
+            "A": "Value A",
+            "B": "Value B"
+        },
+        "id": 3
+    },
+    {
+        "name": "New Formula",
+        "expression": "X = A + B",
+        "variables": {
+            "A": "Value A",
+            "B": "Value B"
+        },
+        "id": 4
+    },
+    {
+        "name": "New Formula",
+        "expression": "X = A + B",
+        "variables": {
+            "A": "Value A",
+            "B": "Value B"
+        },
+        "id": 5
+    },
+    {
+        "name": "New Formula",
+        "expression": "X = A + B",
+        "variables": {
+            "A": "Value A",
+            "B": "Value B"
+        },
+        "id": 6
     }
-  }
 ]
-
